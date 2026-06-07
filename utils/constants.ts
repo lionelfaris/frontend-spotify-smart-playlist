@@ -14,6 +14,7 @@ export const isDifferent = (seedVal: number, recVal: number, max: number) => {
   return diff > 0.15;
 };
 
+// tes
 export const THEMES = {
   dark: {
     bg: "#0a0a0a", surface: "#161616", surfaceHover: "#1e1e1e",
