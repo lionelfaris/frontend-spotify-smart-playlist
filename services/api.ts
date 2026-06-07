@@ -4,7 +4,7 @@ import { SeedTrack, Recommendation } from "../types";
 // 1. Konfigurasi dasar Axios
 const apiClient = axios.create({
   // Gunakan env variable, atau default ke localhost backend FastAPI-mu
-  baseURL: process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8000",
+  baseURL: "https://smart-playlist.rivalfitrah.my.id/",
   headers: {
     "Content-Type": "application/json",
   },
